@@ -29,15 +29,9 @@ Frost Mod is a project i've inherited from a guy who inherited it from other guy
 
 ### Future plans:
 
--Starhopper frost
-
--HLS Frost
-
--New frost model
+-Starhopper frost?
 
 -Frost particles
-
--Frost not going down at the same time as fuel
 
 -Integrated frost in tanks, depreating the parts
 
