@@ -4,8 +4,6 @@ Frost Mod is a project i've inherited from a guy who inherited it from other guy
 
 ## IMPORTANT, before installing it, delete the old mod file as everything has changed
 
-***If there is any clipping or z fighting with the thermal paint, rotate the frost part with the Q and E keys to make it go away.***
-
 ### Right now, the supported vehicles are:
 
 
