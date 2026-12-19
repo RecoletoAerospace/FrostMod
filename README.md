@@ -1,6 +1,6 @@
 # Frost Mod
 
-Frost Mod is a project i've inherited from a guy who inherited it from other guys and so on, but they all stopped working on it so i asked for permission and decided to take over it myself. It's pretty simple, it adds several frost parts that you can attach to a SEP/FnB Starship part (each one has a specific frost matching the tank size) and it generates frost on the vehicle that goes down as you consume fuel. I tried to make it as realistic as possible, with accurate size, where does it start, where does it end... I intend to keep it up to date with the starship mods that release/update and with any new info released by SpaceX or by any means to make it even more precise, regarding the size of the fuel tanks. 
+Frost Mod is a project i've inherited from a guy who inherited it from other guys and so on, but they all stopped working on it so i asked for permission and decided to take over it myself. It's pretty simple, it adds frost to SEP Starship parts that goes down as you consume fuel. I tried to make it as realistic as possible, with accurate size, where does it start, where does it end... I intend to keep it up to date with the starship mods that release/update and with any new info released by SpaceX or by any means to make it even more precise, regarding the size of the fuel tanks. 
 
 ## IMPORTANT, before installing it, delete the old mod file as everything has changed
 
